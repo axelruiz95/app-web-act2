@@ -10,19 +10,7 @@
   <div id="encabezado">
     <h1>Juegos de Halloween</h1>
   </div>
-  <div id="menu">
-    <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="historia.html">Historia</a></li>
-      <li><a href="personajes.html">Personajes</a></li>
-      <li><a href="tradiciones.html">Tradiciones</a></li>
-      <li><a href="galeria.html">Galería</a></li>
-      <li><a href="videos.html">Videos</a></li>
-      <li><a href="juegos.html">Juegos</a></li>
-      <li><a href="curiosidades.html">Curiosidades</a></li>
-      <li><a href="referencias.html">Referencias</a></li>
-    </ul>
-  </div>
+<?php include("includes/header.php"); ?>
   <div id="contenido-principal">
     <h2>Actividades divertidas</h2>
     <ul>

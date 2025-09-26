@@ -27,16 +27,16 @@
 
   <div id="menu">
     <ul>
-      <li><a href="index.html">Inicio</a></li>
-      <li><a href="historia.html">Historia</a></li>
-      <li><a href="personajes.html">Personajes</a></li>
-      <li><a href="tradiciones.html">Tradiciones</a></li>
-      <li><a href="galeria.html">Galería</a></li>
-      <li><a href="videos.html">Videos</a></li>
-      <li><a href="musica.html">Música</a></li>
-      <li><a href="juegos.html">Juegos</a></li>
-      <li><a href="curiosidades.html">Curiosidades</a></li>
-      <li><a href="referencias.html">Referencias</a></li>
+      <li><a href="index.php">Inicio</a></li>
+      <li><a href="historia.php">Historia</a></li>
+      <li><a href="personajes.php">Personajes</a></li>
+      <li><a href="tradiciones.php">Tradiciones</a></li>
+      <li><a href="galeria.php">Galería</a></li>
+      <li><a href="videos.php">Videos</a></li>
+      <li><a href="musica.php">Música</a></li>
+      <li><a href="juegos.php">Juegos</a></li>
+      <li><a href="curiosidades.php">Curiosidades</a></li>
+      <li><a href="referencias.php">Referencias</a></li>
     </ul>
   </div>
 
@@ -51,8 +51,6 @@
     <p>El Universal. (2022, 31 de octubre). <em>El origen y la verdadera historia detrás de Halloween</em>. https://www.eluniversal.com/entretenimiento/194118/el-origen-y-la-verdadera-historia-detras-de-halloween</p>
   </div>
 
-  <div id="piede-pagina">
-    <p>© 2025 Sitio Web de Halloween | Proyecto Académico</p>
-  </div>
+<?php include("includes/footer.php"); ?>
 </body>
 </html>
